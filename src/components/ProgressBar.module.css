@@ -1,0 +1,33 @@
+.section {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    gap: 1rem;
+}
+.back {
+    padding: 0.5rem;
+    border-radius: 100rem;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    aspect-ratio: 1/1;
+    width: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.progress {
+    width: 100%;
+    background-color: #e0e0e0;
+    height: 1rem;
+    border-radius: 100rem;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+.bar {
+    height: 100%;
+    border-radius: 100rem;
+    background-color: var(--primary);
+}
